@@ -8,7 +8,7 @@ window.CLASSROOM_CONFIG = {
 
   callLink: "https://meet.google.com/iaq-iukw-jqr", // Google Meet link for class
 
-  siteTitle: "Shekinah IELTS Classroom",
+  siteTitle: "Juicy Hub IELTS Classroom",
   subtitle: "IELTS General Training · 4-week Band 8 programme",
 
   student: {
