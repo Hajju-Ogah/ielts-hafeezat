@@ -3,8 +3,8 @@
 //  Only the "anon public" key goes here, never the secret key.
 // ============================================================
 window.CLASSROOM_CONFIG = {
-  supabaseUrl: "https://idjrevrfzdzyobiwqjbz.supabase.co",          // e.g. https://abcdxyz.supabase.co
-  supabaseAnonKey: "sb_publishable_50rmRdLGHG1XKS-bNyLm4A_J3h1ZHr1",   // Project Settings → API → anon public
+  supabaseUrl: "PASTE_PROJECT_URL_HERE",          // e.g. https://abcdxyz.supabase.co
+  supabaseAnonKey: "PASTE_ANON_PUBLIC_KEY_HERE",   // Project Settings → API → anon public
 
   callLink: "https://meet.google.com/iaq-iukw-jqr", // Google Meet link for class
 
