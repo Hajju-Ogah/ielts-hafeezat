@@ -12,6 +12,7 @@ window.CLASSROOM_CONFIG = {
   subtitle: "IELTS General Training · 4-week Band 8 programme",
 
   student: {
+    email: "usmanhafeezoh@gmail.com"
     target: "IELTS General Training Band 8.0",
     goal: "4-week IELTS General Training programme. Target: Band 8.0 overall.",
     baselineDate: "14 Dec 2026",
