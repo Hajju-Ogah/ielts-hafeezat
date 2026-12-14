@@ -1,18 +1,18 @@
 // ============================================================
-//  Classroom settings. Paste your NEW Supabase project's values.
-//  Only the "anon public" key goes here, never the secret key.
+//  Classroom settings.
+//  Only the publishable (anon) key goes here, never the secret key.
 // ============================================================
 window.CLASSROOM_CONFIG = {
-  supabaseUrl: "https://idjrevrfzdzyobiwqjbz.supabase.co",          // e.g. https://abcdxyz.supabase.co
-  supabaseAnonKey: "sb_publishable_50rmRdLGHG1XKS-bNyLm4A_J3h1ZHr1",   // Project Settings → API → anon public
+  supabaseUrl: "https://idjrevrfzdzyobiwqjbz.supabase.co",
+  supabaseAnonKey: "sb_publishable_50rmRdLGHG1XKS-bNyLm4A_J3h1ZHr1",
 
-  callLink: "https://meet.google.com/iaq-iukw-jqr", // Google Meet link for class
+  callLink: "https://meet.google.com/iaq-iukw-jqr",
 
   siteTitle: "Juicy Hub IELTS Classroom",
   subtitle: "IELTS General Training · 4-week Band 8 programme",
 
   student: {
-    email: "usmanhafeezoh@gmail.com"
+    email: "usmanhafeezoh@gmail.com",
     target: "IELTS General Training Band 8.0",
     goal: "4-week IELTS General Training programme. Target: Band 8.0 overall.",
     baselineDate: "14 Dec 2026",
