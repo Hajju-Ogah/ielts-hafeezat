@@ -315,7 +315,7 @@ ${v}`}var q=class extends Error{constructor({message:e,code:r,cause:s,name:n}){v
 `)).join(`
 
 `)),c.passages&&(h.passages=c.passages.map(p=>({title:p.title,text:p.text})))),c.kind==="writing"&&Object.assign(h,{writing_task:c.task,question:[c.prompt,...(c.bullets||[]).map(p=>"\u2022 "+p),c.tail].filter(Boolean).join(`
-`),minimum_words:c.minWords,student_answer:(f==null?void 0:f.text)||null,model_answer:d.model||null}),c.kind==="speaking"&&Object.assign(h,{part:c.part,questions:c.part===2?[c.card.topic+" \u2014 "+c.card.bullets.join("; ")+(c.card.last?"; "+c.card.last:"")]:c.questions,transcript:(f==null?void 0:f.transcript)||null}),h}),a=`marking-${Ps(e.full_name)}-day${r}.json`,l={format:"ielts-classroom-export/v2",instructions_for_claude:`You are helping an IELTS GENERAL TRAINING tutor at Shekinah Educational Services mark Day ${r} ("${t.title}") of a student's 4-week course.
+`),minimum_words:c.minWords,student_answer:(f==null?void 0:f.text)||null,model_answer:d.model||null}),c.kind==="speaking"&&Object.assign(h,{part:c.part,questions:c.part===2?[c.card.topic+" \u2014 "+c.card.bullets.join("; ")+(c.card.last?"; "+c.card.last:"")]:c.questions,transcript:(f==null?void 0:f.transcript)||null}),h}),a=`marking-${Ps(e.full_name)}-day${r}.json`,l={format:"ielts-classroom-export/v2",instructions_for_claude:`You are helping an IELTS GENERAL TRAINING tutor at Juicy Hub mark Day ${r} ("${t.title}") of a student's 4-week course.
 Student: ${e.full_name}. Target: ${pt.target||"Band 8.0"}. Baseline: ${pt.baselineText||""}
 
 WHAT TO DO
